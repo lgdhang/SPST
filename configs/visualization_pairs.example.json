@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "note": "Eight visualization examples only; not the 100-pair quantitative test set.",
+  "expected_counts": {
+    "train_content": 0,
+    "train_style": 0,
+    "test_pairs": 8
+  },
+  "train_content": [],
+  "train_style": [],
+  "test_pairs": [
+    {"pair_id": "demo_01", "content": "content/02.jpg", "style": "style/07.png"},
+    {"pair_id": "demo_02", "content": "content/10.jpg", "style": "style/06.png"},
+    {"pair_id": "demo_03", "content": "content/avril.jpg", "style": "style/33.jpg"},
+    {"pair_id": "demo_04", "content": "content/cornell.jpg", "style": "style/la_muse.jpg"},
+    {"pair_id": "demo_05", "content": "content/figures.jpg", "style": "style/mondrian.jpg"},
+    {"pair_id": "demo_06", "content": "content/golden_gate.jpg", "style": "style/rain_princess.jpg"},
+    {"pair_id": "demo_07", "content": "content/RoundBales.jpg", "style": "style/16.png"},
+    {"pair_id": "demo_08", "content": "content/sailboat.jpg", "style": "style/sketch.jpg"}
+  ]
+}
